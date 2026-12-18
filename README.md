@@ -38,7 +38,7 @@ image view/
 ### Build and run
 
 1. Open `image view.sln` in Visual Studio.
-2. Update the connection strings at the top of `image view/Form1.cs` with your own SQL Server instance, database and credentials.
+2. Set the local connection string at the top of `image view/Form1.cs`, then copy `image view/connectionStrings.example.config` to `image view/connectionStrings.config` and put your own SQL Server server, database and credentials in it. `connectionStrings.config` is ignored by git, so the password stays on your machine.
 3. Build and run the project.
 
 ## Usage
