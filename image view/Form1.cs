@@ -11,6 +11,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Data;
 using System.Data.SqlClient;
+using System.Configuration;
 
 namespace image_view
 {
@@ -22,7 +23,7 @@ namespace image_view
         }
         MemoryStream memory = new MemoryStream();
         SqlConnection connection = new SqlConnection(@"data source = AANDROID-123122\SQLEXPRESS; initial catalog = img; integrated security = true");
-        SqlConnection connectionpub = new SqlConnection(@"server =192.168.100.92;database = simpleDatabase ; user id = log1; password=P@ssword1965** ;MultipleActiveResultSets =True;");
+        SqlConnection connectionpub = new SqlConnection(ConfigurationManager.ConnectionStrings["SimpleDatabaseDb"].ConnectionString);
 
 
         private void Form1_Load(object sender, EventArgs e)
